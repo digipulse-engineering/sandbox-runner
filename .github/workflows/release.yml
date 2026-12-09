@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           # Fetch main to check that the tagged commit belongs to it.
           fetch-depth: 0
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # Node 24.22.0 bundles npm 11.19.1. Staged publishing needs npm 11.15.0 or later.
           node-version: 24.22.0
